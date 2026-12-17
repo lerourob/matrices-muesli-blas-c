@@ -1,0 +1,8 @@
+# Vector description
+dims: 3
+
+# And empty lines
+
+
+data :
+1 2 3

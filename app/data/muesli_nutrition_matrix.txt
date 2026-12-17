@@ -1,0 +1,12 @@
+dims : 8x7
+cols : Apricots Cranberries Figs Flakes Goji Nuts Seeds
+labels : Energy Protein Carbohydrates Sugars Fiber Fat Saturated Salt
+data : 
+240 340 267 344 324 669 479
+2.5 0.79 3.6 10.4 12 11.1 23
+53 78.4 54 63.8 58 9.2 2.7
+35 65.1 43 0.9 47 4.2 0.6
+7.8 4.45 13 8.9 10 9.1 26.8
+0 0.41 1.2 3.3 2.9 62 36.3
+0 0.07 0.1 0.8 1.1 7.2 4.3
+0 0.01 0.16 0.008 0.86 0.009 0.050

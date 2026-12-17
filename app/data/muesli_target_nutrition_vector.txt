@@ -1,0 +1,11 @@
+dims : 8x1
+labels : Energy Protein Carbohydrates Sugars Fiber Fat Saturated Salt
+data : 
+363.52
+9.8897
+52.944
+11.227
+10.4655
+10.0393
+1.4431
+0.04842

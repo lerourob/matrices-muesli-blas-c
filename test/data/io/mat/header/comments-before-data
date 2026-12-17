@@ -1,0 +1,8 @@
+# Matrix description
+dims:3 x2
+
+# And empty lines
+
+
+data :
+1 2 3 4 5 6
