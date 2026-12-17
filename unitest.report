@@ -1,0 +1,31 @@
+ * equals           	       Preconditions	    3	     3	         0	     0
+ * equals           	      Positive tests	    2	     2	         0	     0
+ * norm             	       Preconditions	    1	     1	         0	     0
+ * norm             	      Positive tests	    1	     1	         0	     0
+ * add              	       Preconditions	    5	     5	         0	     0
+ * add              	      Positive tests	    1	     1	         0	     0
+ * sub              	       Preconditions	    5	     5	         0	     0
+ * sub              	      Positive tests	    1	     1	         0	     0
+ * scaling          	       Preconditions	    2	     2	         0	     0
+ * scaling          	      Positive tests	    1	     1	         0	     0
+ * nonneg           	       Preconditions	    2	     2	         0	     0
+ * nonneg           	      Positive tests	    1	     1	         0	     0
+ unit::0_vec         	           All tests	   25	    25	         0	     0
+
+ * transpose        	      Negative tests	    1	     1	         0	     0
+ * transpose        	      Positive tests	    1	     1	         0	     0
+ * mat_vec_mul_variant_ij	                  %s	    0	     0	         0	     0
+ * mat_vec_mul_variant_ij	      Negative tests	    1	     1	         0	     0
+ * mat_vec_mul_variant_ij	      Positive tests	    1	     1	         0	     0
+ * mat_vec_mul_variant_ji	                  %s	    1	     1	         0	     0
+ * mat_vec_mul_variant_ji	      Positive tests	    1	     1	         0	     0
+ unit::1_mat         	           All tests	    6	     6	         0	     0
+
+ * load_vec         	       Preconditions	    2	     2	         0	     0
+ * load_vec         	      Negative tests	   10	    10	         0	     0
+ * load_vec         	      Positive tests	    8	     8	         0	     0
+ * load_mat         	       Preconditions	    2	     2	         0	     0
+ * load_mat         	      Negative tests	   12	    12	         0	     0
+ * load_mat         	      Positive tests	    5	     5	         0	     0
+ unit::2_io          	           All tests	   39	    39	         0	     0
+
